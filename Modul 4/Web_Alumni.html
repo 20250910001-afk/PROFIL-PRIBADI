@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SI CONNECT - Portal Alumni</title>
+
+    <link rel="stylesheet" href="Web_Alumni.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo">SI<span>Connect</span></div>
+
+        <nav>
+            <a href="#home">Beranda</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#alumni">Data Alumni</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Terhubung Kembali,<br>
+                <span>Bertumbuh Bersama.</span>
+            </h1>
+
+            <p>
+                Selamat datang di portal Alumni Prodi Sistem Informasi
+                Tempat untuk menjalin silaturahmi,
+                berbagi pengalaman, dan membangun
+                koneksi bersama seluruh alumni prodi sistem informasi.
+            </p>
+
+            <a href="#alumni" class="btn">Jelajahi Alumni</a>
+        </div>
+
+        <div class="hero-image">
+            <div class="image-box">
+                <h2>Alumni Network</h2>
+                <p>Satu almamater, banyak cerita.</p>
+                <div class="number">1.250+</div>
+                <p>Alumni Terdaftar</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div>
+            <h2>1.250+</h2>
+            <p>Total Alumni</p>
+        </div>
+
+        <div>
+            <h2>18</h2>
+            <p>Angkatan</p>
+        </div>
+
+        <div>
+            <h2>32+</h2>
+            <p>Bidang Pekerjaan</p>
+        </div>
+    </section>
+
+    <section class="about" id="tentang">
+        <h2>Tentang <span>AlumniConnect</span></h2>
+
+        <p>
+            AlumniConnect merupakan platform digital yang
+            menjadi wadah bagi para alumni sistem informasi untuk tetap
+            terhubung dengan almamater. Website ini
+            menyediakan informasi alumni, pencarian data,
+            serta sarana komunikasi antaralumni.
+        </p>
+    </section>
+
+    
+    <section class="alumni" id="alumni">
+        <h2>Data Alumni</h2>
+        <p class="subtitle">
+            Temukan dan kenali kembali teman alumni kamu.
+        </p>
+
+        <div class="search">
+            <input type="text" id="search"
+                placeholder="Cari nama alumni...">
+
+            <select id="filterJurusan">
+                <option value="">Angkatan</option>
+                <option value="Sistem Informasi">SINFC 2019</option>
+                <option value="Informatika">SINFC 2020</option>
+                <option value="Manajemen">SINFC 2021</option>
+            </select>
+        </div>
+
+        <div class="alumni-container">
+
+            <div class="card" data-jurusan="Sistem Informasi">
+                <div class="avatar">NP</div>
+                <h3>Nadia Putri</h3>
+                <p>Sistem Informasi</p>
+                <p>Angkatan 2019</p>
+                <span>UI/UX Designer</span>
+            </div>
+
+            <div class="card" data-jurusan="Informatika">
+                <div class="avatar">RP</div>
+                <h3>Rizky Pratama</h3>
+                <p>Sistem Informasi 2020</p>
+                <p>Angkatan 2023</p>
+                <span>Software Engineer</span>
+            </div>
+
+            <div class="card" data-jurusan="Manajemen">
+                <div class="avatar">AR</div>
+                <h3>Aulia Rahma</h3>
+                <p>Sistem Informasi 2021</p>
+                <p>Angkatan 2022</p>
+                <span>Business Analyst</span>
+            </div>
+
+            <div class="card" data-jurusan="Sistem Informasi">
+                <div class="avatar">DS</div>
+                <h3>Dimas Saputra</h3>
+                <p>Sistem Informasi</p>
+                <p>Angkatan 2019</p>
+                <span>Data Analyst</span>
+            </div>
+
+            <div class="card" data-jurusan="Informatika">
+                <div class="avatar">FA</div>
+                <h3>Farhan Akbar</h3>
+                <p>Sistem Informasi</p>
+                <p>Angkatan 2020</p>
+                <span>Web Developer</span>
+            </div>
+
+            <div class="card" data-jurusan="Manajemen">
+                <div class="avatar">CL</div>
+                <h3>Citra Lestari</h3>
+                <p>Sistem Informasi</p>
+                <p>Angkatan 2021</p>
+                <span>Staff Administrasi</span>
+            </div>
+
+        </div>
+
+        <p id="notFound">Data alumni tidak ditemukan.</p>
+    </section>
+
+    <section class="contact" id="kontak">
+        <h2>Hubungi Kami</h2>
+        <p>
+            Punya pertanyaan atau ingin berbagi informasi?
+            Silakan kirim pesan kepada kami.
+        </p>
+
+        <form id="contactForm">
+            <input type="text" id="nama"
+                placeholder="Nama lengkap" required>
+
+            <input type="email"
+                placeholder="Email" required>
+
+            <textarea placeholder="Tulis pesan kamu..."
+                required></textarea>
+
+            <button type="submit">Kirim Pesan</button>
+        </form>
+
+        <p id="pesan"></p>
+    </section>
+
+    <footer>
+        <h3>AlumniConnect</h3>
+        <p>Menghubungkan kenangan, membangun masa depan.</p>
+        <p>© 2026 AlumniConnect. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

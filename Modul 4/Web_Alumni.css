@@ -1,0 +1,367 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f7f9fc;
+    color: #1c2b40;
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #152d4b;
+}
+
+.logo span {
+    color: #2867d8;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #2867d8;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 10%;
+    background: #edf3fc;
+}
+
+.hero-content {
+    width: 55%;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #152d4b;
+    line-height: 1.3;
+}
+
+.hero h1 span {
+    color: #2867d8;
+}
+
+.hero p {
+    margin: 20px 0;
+    line-height: 1.8;
+    color: #68778b;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #2867d8;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background: #174ba9;
+}
+
+.hero-image {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+}
+
+.image-box {
+    background: white;
+    padding: 45px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.image-box h2 {
+    color: #152d4b;
+}
+
+.number {
+    font-size: 40px;
+    font-weight: bold;
+    color: #2867d8;
+    margin-top: 20px;
+}
+
+/* STATISTIK */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 35px 10%;
+    background: #152d4b;
+    color: white;
+    text-align: center;
+}
+
+.stats h2 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.stats p {
+    font-size: 13px;
+    color: #c5d2e3;
+}
+
+/* TENTANG */
+.about {
+    padding: 80px 15%;
+    text-align: center;
+}
+
+.about h2,
+.alumni h2,
+.contact h2 {
+    font-size: 32px;
+    color: #152d4b;
+    margin-bottom: 20px;
+}
+
+.about h2 span {
+    color: #2867d8;
+}
+
+.about p {
+    color: #68778b;
+    line-height: 1.9;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* ALUMNI */
+.alumni {
+    padding: 80px 10%;
+    background: white;
+    text-align: center;
+}
+
+.subtitle {
+    color: #68778b;
+    margin-bottom: 30px;
+}
+
+.search {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.search input,
+.search select {
+    padding: 13px;
+    width: 250px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+}
+
+.search input:focus,
+.search select:focus {
+    border-color: #2867d8;
+}
+
+.alumni-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #f7f9fc;
+    padding: 30px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.avatar {
+    width: 65px;
+    height: 65px;
+    background: #2867d8;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 20px;
+    margin: auto auto 15px;
+}
+
+.card h3 {
+    color: #152d4b;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #68778b;
+    font-size: 13px;
+    margin: 5px;
+}
+
+.card span {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 7px 13px;
+    background: #e1ebff;
+    color: #2867d8;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+#notFound {
+    display: none;
+    margin-top: 30px;
+    color: #68778b;
+}
+
+/* KONTAK */
+.contact {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.contact > p {
+    color: #68778b;
+    margin-bottom: 25px;
+}
+
+.contact form {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    border-color: #2867d8;
+}
+
+.contact button {
+    padding: 14px;
+    border: none;
+    background: #2867d8;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background: #174ba9;
+}
+
+/* FOOTER */
+footer {
+    padding: 35px;
+    text-align: center;
+    background: #152d4b;
+    color: white;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 12px;
+    margin-top: 8px;
+    color: #c5d2e3;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .stats {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .alumni-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .search {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .search input,
+    .search select {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .alumni-container {
+        grid-template-columns: 1fr;
+    }
+}
